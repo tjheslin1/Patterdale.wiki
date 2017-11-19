@@ -1,6 +1,6 @@
 ## What is it?
 
-Patterdale monitors Oracle databases and exports metrics conforming to [Prometheus](https://github.com/prometheus/prometheus) standards.
+Patterdale is a standalone application for monitoring Oracle databases. It exports metrics conforming to [Prometheus](https://github.com/prometheus/prometheus) standards.
 
 ## Configuration
 
