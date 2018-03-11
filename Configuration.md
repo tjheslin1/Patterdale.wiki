@@ -1,20 +1,12 @@
 The example `docker run` command from the README includes two volume mounts:
 
-<<<<<<< HEAD
-§`docker run -d -p 7000:7000 -v /your/jdbc/ojdbc8.jar:/app/ojdbc8.jar -v /your/config/directory:/config -v /your/secrets/directory:/passwords tjheslin1/patterdale:1.2.1`
-=======
-`docker run -d -p 7000:7000 -v /your/jdbc/ojdbc8.jar:/app/ojdbc8.jar -v /your/config/directory:/config -v /your/secrets/directory:/passwords tjheslin1/patterdale:1.1.1`
->>>>>>> 27815936030323495f790578d637ed2e19de7a7d
+`docker run -d -p 7000:7000 -v /your/jdbc/ojdbc8.jar:/app/ojdbc8.jar -v /your/config/directory:/config -v /your/secrets/directory:/passwords tjheslin1/patterdale:1.2.1`
 
 ## System properties
 
 ### `logback.xml`
 
-<<<<<<< HEAD
 If a `logback.xml` file is included in the directory passed into the `/config` container volume,
-=======
-If a `logback.xml` file is included in the directory passed into the `/config` container volume, 
->>>>>>> 27815936030323495f790578d637ed2e19de7a7d
 this will override the default logging.
 
 ### `config.file`
@@ -28,12 +20,7 @@ The default will display the `patterdale.yml` configuration by referring to the 
 
 ### `passwords.file`
 
-<<<<<<< HEAD
 The local path to the `passwords.yml` file.
-=======
-The local path to the `passwords.yml` file. 
->>>>>>> 27815936030323495f790578d637ed2e19de7a7d
-Application configuration as well as database connection and probe information is defined here.
 
 ## patterdale.yml
 
@@ -45,11 +32,7 @@ Application configuration as well as database connection and probe information i
 After which the next call to /metrics will trigger a full scrape of all database probes and store in the cache again. This is to prevent overloading the databases with requests.
 
 `probeConnectionWaitInSeconds` is the time, in seconds, to wait during a probe scrape for the initial database connection pools to be initialised.
-<<<<<<< HEAD
 If this times out, no metrics for that probe are returned.
-=======
-If this times out, no metrics for that probe are returned. 
->>>>>>> 27815936030323495f790578d637ed2e19de7a7d
 The app will wait for this time for each scrape, once it has passed once it will always pass.
 
 `databases` is a list of the databases the application will connect to.
