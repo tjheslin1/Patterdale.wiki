@@ -22,3 +22,5 @@ The currently provided _probe_ types are:
 - list (see [ListOracleSQLProbe.java](https://github.com/tjheslin1/Patterdale/blob/master/src/main/java/io/github/tjheslin1/patterdale/metrics/probe/ListOracleSQLProbe.java))
 
 For more information on the usages of these _probes_ and adding more probes, see [Probes](Probes).
+
+![Example view of Patterdale metrics within Prometheus](https://github.com/tjheslin1/Patterdale/blob/master/docs/Patterdale_screenshot.png)
