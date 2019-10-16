@@ -2,9 +2,17 @@
 
 Patterdale is a standalone application for monitoring Oracle databases. It exports metrics conforming to [Prometheus](https://github.com/prometheus/prometheus) standards.
 
+## Contents
+
+- [Configuration](configuration.md)
+- [Probes](probes.md)
+- [Example Probes](example-probes.md)
+- [Endpoints](endpoints.md)
+- [Local testing](Local-testing.md)
+
 ## Configuration
 
-Patterdale expects two files. `patterdale.yml` and `passwords.yml`. 
+Patterdale expects two files. `patterdale.yml` and `passwords.yml`.
 
 `patterdale.yml` defines core application properties such as the HTTP port to run on, as well as the databases to connect to and the _probes_ to run on each of these databases.
 
@@ -23,4 +31,4 @@ The currently provided _probe_ types are:
 
 For more information on the usages of these _probes_ and adding more probes, see [Probes](Probes).
 
-![Example view of Patterdale metrics within Prometheus](https://github.com/tjheslin1/Patterdale/blob/master/docs/Patterdale_screenshot.png)
+Some curated examples can be found [here](example-probes.md).
